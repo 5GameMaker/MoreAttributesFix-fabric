@@ -1,0 +1,14 @@
+{
+    "required": true,
+    "package": "net.buj.moreattributesfix.mixin",
+    "compatibilityLevel": "JAVA_25",
+    "mixins": [
+        "ClientboundUpdateAttributesMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    },
+    "overwrites": {
+        "requireAnnotations": true
+    }
+}

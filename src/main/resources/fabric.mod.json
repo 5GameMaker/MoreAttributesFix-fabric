@@ -1,0 +1,18 @@
+{
+    "schemaVersion": 1,
+    "name": "MoreAttributesFix",
+    "id": "moreattributesfix",
+    "authors": ["buj"],
+    "license": "WTFPL",
+    "version": "${version}",
+    "environment": "*",
+    "description": "Makes clientbound/minecraft:update_attributes have unlimited entries",
+    "icon": "assets/moreattributesfix/icon.png",
+    "mixins": ["moreattributesfix.mixins.json"],
+    "contact": {
+        "sources": "https://github.com/5GameMaker/MoreAttributesFix-fabric"
+    },
+    "depends": {
+        "minecraft": "~26.3"
+    }
+}
